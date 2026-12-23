@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="184" viewBox="0 0 520 184"><title>Coding Agent Lab</title>
+<rect x="0" y="0" width="520" height="184" fill="#161d3b" rx="17"/>
+<rect x="1" y="1" width="518" height="182" fill="none" rx="16" stroke="#394063" stroke-width="2"/>
+<text x="25" y="36" font-family="Consolas,monospace" font-weight="700" font-size="15" letter-spacing="1" fill="#8ef0db">01  /  TYPESCRIPT</text>
+<text x="24" y="82" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="31" letter-spacing="-0.6" fill="#f3f3ff">Coding Agent Lab</text>
+<text x="25" y="121" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="19" letter-spacing="0" fill="#b8c6e7">Build a CLI coding assistant</text>
+<text x="25" y="146" font-family="Segoe UI,Arial,sans-serif" font-weight="400" font-size="19" letter-spacing="0" fill="#b8c6e7">one lab at a time.</text>
+<style>@media(prefers-reduced-motion:no-preference){.light{animation:blink 2s ease-in-out infinite alternate}}@keyframes blink{from{opacity:.2}to{opacity:1}}</style>
+<rect x="349" y="43" width="135" height="103" fill="#263463" rx="9"/>
+<rect x="355" y="36" width="135" height="103" fill="#0b122d" rx="9" stroke="#8ef0db" stroke-width="2"/>
+<rect x="356" y="60" width="133" height="1" fill="#354675" />
+<rect x="367" y="46" width="6" height="6" fill="#ff998c" rx="3"/>
+<rect x="379" y="46" width="6" height="6" fill="#ffd3a2" rx="3"/>
+<rect x="391" y="46" width="6" height="6" fill="#8ef0db" rx="3"/>
+<path d="M371 77l14 11-14 11" fill="none" stroke="#8ef0db" stroke-width="5"/>
+<rect x="394" y="99" width="19" height="4" fill="#8ef0db" class="light"/>
+<rect x="435" y="112" width="3" height="12" fill="#9c94e8" />
+<rect x="440" y="115" width="3" height="9" fill="#9c94e8" />
+<rect x="445" y="111" width="3" height="13" fill="#9c94e8" />
+<rect x="450" y="114" width="3" height="10" fill="#9c94e8" />
+<rect x="455" y="106" width="3" height="18" fill="#9c94e8" />
+<rect x="460" y="103" width="3" height="21" fill="#9c94e8" />
+<rect x="465" y="109" width="3" height="15" fill="#9c94e8" />
+<rect x="470" y="104" width="3" height="20" fill="#9c94e8" />
+<path d="M481 28l1 9 9 1 -9 1 -1 9 -1 -9 -9 -1 9 -1Z" fill="#fff4cf" />
+</svg>
