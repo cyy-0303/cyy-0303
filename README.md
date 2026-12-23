@@ -1,15 +1,8 @@
 <img src="./assets/dusk.svg" width="100%" alt="Licaiyi · Computer Science at Sun Yat-sen University" />
 
-## Hi, I’m Licaiyi 👋
+中山大学计算机专业在读。这里放一些课程实验和个人项目。
 
-I study computer science at **Sun Yat-sen University**. I like taking an AI agent apart to see how it picks a tool, reads the result and decides what to do next.
-
-<details>
-<summary>中文简介</summary>
-
-我是中山大学计算机专业的学生。最近在研究编程助手怎么调用工具，也做了一个让七个智能体分工协作的实验。其中两个专门唱反调，一个看多，一个看空，最后由风控员检查双方的判断。
-
-</details>
+Computer science student at Sun Yat-sen University. This is a collection of my coursework and side projects.
 
 ## Selected projects
 
